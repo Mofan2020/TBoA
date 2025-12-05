@@ -1,0 +1,3653 @@
+{
+  "Items": {
+    "0": {
+      "id": "0",
+      "content": "前路迷茫，无法预测",
+      "target": [
+        "Lost",
+        "ID=0",
+        "Dark"
+      ]
+    },
+    "1": {
+      "id": "1",
+      "content": "别失望",
+      "target": [
+        "Answer",
+        "Page=1",
+        ""
+      ]
+    },
+    "2": {
+      "id": "2",
+      "content": "不必为你无法控制的事情而担心",
+      "target": [
+        "Answer",
+        "Page=2",
+        ""
+      ]
+    },
+    "3": {
+      "id": "3",
+      "content": "不要忘记微笑",
+      "target": [
+        "Answer",
+        "Page=3",
+        ""
+      ]
+    },
+    "4": {
+      "id": "4",
+      "content": "阳光",
+      "target": [
+        "Answer",
+        "Page=4",
+        ""
+      ]
+    },
+    "5": {
+      "id": "5",
+      "content": "挥手道别",
+      "target": [
+        "Answer",
+        "Page=5",
+        ""
+      ]
+    },
+    "6": {
+      "id": "6",
+      "content": "你失去的某天会以不同的方式归还于你",
+      "target": [
+        "Answer",
+        "Page=6",
+        ""
+      ]
+    },
+    "7": {
+      "id": "7",
+      "content": "你的状态很不对",
+      "target": [
+        "Answer",
+        "Page=7",
+        ""
+      ]
+    },
+    "8": {
+      "id": "8",
+      "content": "这是个麻烦",
+      "target": [
+        "Answer",
+        "Page=8",
+        ""
+      ]
+    },
+    "9": {
+      "id": "9",
+      "content": "你或许需要突破",
+      "target": [
+        "Answer",
+        "Page=9",
+        ""
+      ]
+    },
+    "10": {
+      "id": "10",
+      "content": "放弃",
+      "target": [
+        "Answer",
+        "Page=10",
+        ""
+      ]
+    },
+    "11": {
+      "id": "11",
+      "content": "你唯一能做的只有把握现在",
+      "target": [
+        "Answer",
+        "Page=11",
+        ""
+      ]
+    },
+    "12": {
+      "id": "12",
+      "content": "学会珍惜",
+      "target": [
+        "Answer",
+        "Page=12",
+        ""
+      ]
+    },
+    "13": {
+      "id": "13",
+      "content": "改变心情",
+      "target": [
+        "Answer",
+        "Page=13",
+        ""
+      ]
+    },
+    "14": {
+      "id": "14",
+      "content": "一直走下去",
+      "target": [
+        "Answer",
+        "Page=14",
+        ""
+      ]
+    },
+    "15": {
+      "id": "15",
+      "content": "优秀",
+      "target": [
+        "Answer",
+        "Page=15",
+        ""
+      ]
+    },
+    "16": {
+      "id": "16",
+      "content": "坚持不解的努力",
+      "target": [
+        "Answer",
+        "Page=16",
+        ""
+      ]
+    },
+    "17": {
+      "id": "17",
+      "content": "不适合",
+      "target": [
+        "Answer",
+        "Page=17",
+        ""
+      ]
+    },
+    "18": {
+      "id": "18",
+      "content": "愉快生活",
+      "target": [
+        "Answer",
+        "Page=18",
+        ""
+      ]
+    },
+    "19": {
+      "id": "19",
+      "content": "终点",
+      "target": [
+        "Answer",
+        "Page=19",
+        ""
+      ]
+    },
+    "20": {
+      "id": "20",
+      "content": "换一个方向",
+      "target": [
+        "Answer",
+        "Page=20",
+        ""
+      ]
+    },
+    "21": {
+      "id": "21",
+      "content": "岁月静好",
+      "target": [
+        "Answer",
+        "Page=21",
+        ""
+      ]
+    },
+    "22": {
+      "id": "22",
+      "content": "放轻松这很简单",
+      "target": [
+        "Answer",
+        "Page=22",
+        ""
+      ]
+    },
+    "23": {
+      "id": "23",
+      "content": "早点儿开始",
+      "target": [
+        "Answer",
+        "Page=23",
+        ""
+      ]
+    },
+    "24": {
+      "id": "24",
+      "content": "不要后悔",
+      "target": [
+        "Answer",
+        "Page=24",
+        ""
+      ]
+    },
+    "25": {
+      "id": "25",
+      "content": "也许会退到",
+      "target": [
+        "Answer",
+        "Page=25",
+        ""
+      ]
+    },
+    "26": {
+      "id": "26",
+      "content": "沉默",
+      "target": [
+        "Answer",
+        "Page=26",
+        ""
+      ]
+    },
+    "27": {
+      "id": "27",
+      "content": "好像平凡了点",
+      "target": [
+        "Answer",
+        "Page=27",
+        ""
+      ]
+    },
+    "28": {
+      "id": "28",
+      "content": "糊涂一点更好",
+      "target": [
+        "Answer",
+        "Page=28",
+        ""
+      ]
+    },
+    "29": {
+      "id": "29",
+      "content": "善待自己",
+      "target": [
+        "Answer",
+        "Page=29",
+        ""
+      ]
+    },
+    "30": {
+      "id": "30",
+      "content": "放手",
+      "target": [
+        "Answer",
+        "Page=30",
+        ""
+      ]
+    },
+    "31": {
+      "id": "31",
+      "content": "呼吸一下新鲜空气",
+      "target": [
+        "Answer",
+        "Page=31",
+        ""
+      ]
+    },
+    "32": {
+      "id": "32",
+      "content": "没有答案",
+      "target": [
+        "Answer",
+        "Page=32",
+        ""
+      ]
+    },
+    "33": {
+      "id": "33",
+      "content": "感恩，运气会越来越好",
+      "target": [
+        "Answer",
+        "Page=33",
+        ""
+      ]
+    },
+    "34": {
+      "id": "34",
+      "content": "原谅",
+      "target": [
+        "Answer",
+        "Page=34",
+        ""
+      ]
+    },
+    "35": {
+      "id": "35",
+      "content": "自我欣赏",
+      "target": [
+        "Answer",
+        "Page=35",
+        ""
+      ]
+    },
+    "36": {
+      "id": "36",
+      "content": "复杂的事情简单做",
+      "target": [
+        "Answer",
+        "Page=36",
+        ""
+      ]
+    },
+    "37": {
+      "id": "37",
+      "content": "学会自己保护自己",
+      "target": [
+        "Answer",
+        "Page=37",
+        ""
+      ]
+    },
+    "38": {
+      "id": "38",
+      "content": "奇迹",
+      "target": [
+        "Answer",
+        "Page=38",
+        ""
+      ]
+    },
+    "39": {
+      "id": "39",
+      "content": "给自己一个肯定",
+      "target": [
+        "Answer",
+        "Page=39",
+        ""
+      ]
+    },
+    "40": {
+      "id": "40",
+      "content": "甜",
+      "target": [
+        "Answer",
+        "Page=40",
+        ""
+      ]
+    },
+    "41": {
+      "id": "41",
+      "content": "摆正心态",
+      "target": [
+        "Answer",
+        "Page=41",
+        ""
+      ]
+    },
+    "42": {
+      "id": "42",
+      "content": "种下满足，收获幸福",
+      "target": [
+        "Answer",
+        "Page=42",
+        ""
+      ]
+    },
+    "43": {
+      "id": "43",
+      "content": "把握现在",
+      "target": [
+        "Answer",
+        "Page=43",
+        ""
+      ]
+    },
+    "44": {
+      "id": "44",
+      "content": "学会好奇",
+      "target": [
+        "Answer",
+        "Page=44",
+        ""
+      ]
+    },
+    "45": {
+      "id": "45",
+      "content": "最美丽的一天",
+      "target": [
+        "Answer",
+        "Page=45",
+        ""
+      ]
+    },
+    "46": {
+      "id": "46",
+      "content": "彼岸",
+      "target": [
+        "Answer",
+        "Page=46",
+        ""
+      ]
+    },
+    "47": {
+      "id": "47",
+      "content": "停止",
+      "target": [
+        "Answer",
+        "Page=47",
+        ""
+      ]
+    },
+    "48": {
+      "id": "48",
+      "content": "坚强",
+      "target": [
+        "Answer",
+        "Page=48",
+        ""
+      ]
+    },
+    "49": {
+      "id": "49",
+      "content": "永恒",
+      "target": [
+        "Answer",
+        "Page=49",
+        ""
+      ]
+    },
+    "50": {
+      "id": "50",
+      "content": "常常是最后一把钥匙打开了神殿门",
+      "target": [
+        "Answer",
+        "Page=50",
+        ""
+      ]
+    },
+    "51": {
+      "id": "51",
+      "content": "不要刻意隐藏",
+      "target": [
+        "Answer",
+        "Page=51",
+        ""
+      ]
+    },
+    "52": {
+      "id": "52",
+      "content": "停止悲伤",
+      "target": [
+        "Answer",
+        "Page=52",
+        ""
+      ]
+    },
+    "53": {
+      "id": "53",
+      "content": "不要刻意压抑",
+      "target": [
+        "Answer",
+        "Page=53",
+        ""
+      ]
+    },
+    "54": {
+      "id": "54",
+      "content": "背不动的就放下",
+      "target": [
+        "Answer",
+        "Page=54",
+        ""
+      ]
+    },
+    "55": {
+      "id": "55",
+      "content": "不要怕",
+      "target": [
+        "Answer",
+        "Page=55",
+        ""
+      ]
+    },
+    "56": {
+      "id": "56",
+      "content": "安静",
+      "target": [
+        "Answer",
+        "Page=56",
+        ""
+      ]
+    },
+    "57": {
+      "id": "57",
+      "content": "想念",
+      "target": [
+        "Answer",
+        "Page=57",
+        ""
+      ]
+    },
+    "58": {
+      "id": "58",
+      "content": "驻足静立",
+      "target": [
+        "Answer",
+        "Page=58",
+        ""
+      ]
+    },
+    "59": {
+      "id": "59",
+      "content": "活下去",
+      "target": [
+        "Answer",
+        "Page=59",
+        ""
+      ]
+    },
+    "60": {
+      "id": "60",
+      "content": "去爱",
+      "target": [
+        "Answer",
+        "Page=60",
+        ""
+      ]
+    },
+    "61": {
+      "id": "61",
+      "content": "回家",
+      "target": [
+        "Answer",
+        "Page=61",
+        ""
+      ]
+    },
+    "62": {
+      "id": "62",
+      "content": "未解之谜",
+      "target": [
+        "Answer",
+        "Page=62",
+        ""
+      ]
+    },
+    "63": {
+      "id": "63",
+      "content": "相遇",
+      "target": [
+        "Answer",
+        "Page=63",
+        ""
+      ]
+    },
+    "64": {
+      "id": "64",
+      "content": "陌生人",
+      "target": [
+        "Answer",
+        "Page=64",
+        ""
+      ]
+    },
+    "65": {
+      "id": "65",
+      "content": "告别",
+      "target": [
+        "Answer",
+        "Page=65",
+        ""
+      ]
+    },
+    "66": {
+      "id": "66",
+      "content": "本能",
+      "target": [
+        "Answer",
+        "Page=66",
+        ""
+      ]
+    },
+    "67": {
+      "id": "67",
+      "content": "取暖",
+      "target": [
+        "Answer",
+        "Page=67",
+        ""
+      ]
+    },
+    "68": {
+      "id": "68",
+      "content": "重逢",
+      "target": [
+        "Answer",
+        "Page=68",
+        ""
+      ]
+    },
+    "69": {
+      "id": "69",
+      "content": "不要去忘记",
+      "target": [
+        "Answer",
+        "Page=69",
+        ""
+      ]
+    },
+    "70": {
+      "id": "70",
+      "content": "自信起来吧",
+      "target": [
+        "Answer",
+        "Page=70",
+        ""
+      ]
+    },
+    "71": {
+      "id": "71",
+      "content": "爱",
+      "target": [
+        "Answer",
+        "Page=71",
+        ""
+      ]
+    },
+    "72": {
+      "id": "72",
+      "content": "接受那些消失的",
+      "target": [
+        "Answer",
+        "Page=72",
+        ""
+      ]
+    },
+    "73": {
+      "id": "73",
+      "content": "到此为止",
+      "target": [
+        "Answer",
+        "Page=73",
+        ""
+      ]
+    },
+    "74": {
+      "id": "74",
+      "content": "一步之遥",
+      "target": [
+        "Answer",
+        "Page=74",
+        ""
+      ]
+    },
+    "75": {
+      "id": "75",
+      "content": "保存",
+      "target": [
+        "Answer",
+        "Page=75",
+        ""
+      ]
+    },
+    "76": {
+      "id": "76",
+      "content": "虚无的关系",
+      "target": [
+        "Answer",
+        "Page=76",
+        ""
+      ]
+    },
+    "77": {
+      "id": "77",
+      "content": "时间有限",
+      "target": [
+        "Answer",
+        "Page=77",
+        ""
+      ]
+    },
+    "78": {
+      "id": "78",
+      "content": "迷失的世界",
+      "target": [
+        "Answer",
+        "Page=78",
+        ""
+      ]
+    },
+    "79": {
+      "id": "79",
+      "content": "慢下来",
+      "target": [
+        "Answer",
+        "Page=79",
+        ""
+      ]
+    },
+    "80": {
+      "id": "80",
+      "content": "可怕",
+      "target": [
+        "Answer",
+        "Page=80",
+        ""
+      ]
+    },
+    "81": {
+      "id": "81",
+      "content": "了不起",
+      "target": [
+        "Answer",
+        "Page=81",
+        ""
+      ]
+    },
+    "82": {
+      "id": "82",
+      "content": "一个正在到来的晴天",
+      "target": [
+        "Answer",
+        "Page=82",
+        ""
+      ]
+    },
+    "83": {
+      "id": "83",
+      "content": "好天气",
+      "target": [
+        "Answer",
+        "Page=83",
+        ""
+      ]
+    },
+    "84": {
+      "id": "84",
+      "content": "旧梦",
+      "target": [
+        "Answer",
+        "Page=84",
+        ""
+      ]
+    },
+    "85": {
+      "id": "85",
+      "content": "挽留",
+      "target": [
+        "Answer",
+        "Page=85",
+        ""
+      ]
+    },
+    "86": {
+      "id": "86",
+      "content": "逆水行舟",
+      "target": [
+        "Answer",
+        "Page=86",
+        ""
+      ]
+    },
+    "87": {
+      "id": "87",
+      "content": "被排挤",
+      "target": [
+        "Answer",
+        "Page=87",
+        ""
+      ]
+    },
+    "88": {
+      "id": "88",
+      "content": "可以期待的未来",
+      "target": [
+        "Answer",
+        "Page=88",
+        ""
+      ]
+    },
+    "89": {
+      "id": "89",
+      "content": "平平安安",
+      "target": [
+        "Answer",
+        "Page=89",
+        ""
+      ]
+    },
+    "90": {
+      "id": "90",
+      "content": "挥别错的",
+      "target": [
+        "Answer",
+        "Page=90",
+        ""
+      ]
+    },
+    "91": {
+      "id": "91",
+      "content": "朴素",
+      "target": [
+        "Answer",
+        "Page=91",
+        ""
+      ]
+    },
+    "92": {
+      "id": "92",
+      "content": "成为了事实",
+      "target": [
+        "Answer",
+        "Page=92",
+        ""
+      ]
+    },
+    "93": {
+      "id": "93",
+      "content": "萌芽",
+      "target": [
+        "Answer",
+        "Page=93",
+        ""
+      ]
+    },
+    "94": {
+      "id": "94",
+      "content": "有一些重要的事",
+      "target": [
+        "Answer",
+        "Page=94",
+        ""
+      ]
+    },
+    "95": {
+      "id": "95",
+      "content": "让你泪流满脸的",
+      "target": [
+        "Answer",
+        "Page=95",
+        ""
+      ]
+    },
+    "96": {
+      "id": "96",
+      "content": "不知所措",
+      "target": [
+        "Answer",
+        "Page=96",
+        ""
+      ]
+    },
+    "97": {
+      "id": "97",
+      "content": "给人依赖",
+      "target": [
+        "Answer",
+        "Page=97",
+        ""
+      ]
+    },
+    "98": {
+      "id": "98",
+      "content": "对未知前途的期盼",
+      "target": [
+        "Answer",
+        "Page=98",
+        ""
+      ]
+    },
+    "99": {
+      "id": "99",
+      "content": "用平淡的心态去追求",
+      "target": [
+        "Answer",
+        "Page=99",
+        ""
+      ]
+    },
+    "100": {
+      "id": "100",
+      "content": "前路迷茫，无法预测",
+      "target": [
+        "Lost",
+        "ID=0",
+        "Dark"
+      ]
+    },
+    "101": {
+      "id": "101",
+      "content": "控制自己的情绪",
+      "target": [
+        "Answer",
+        "Page=101",
+        ""
+      ]
+    },
+    "102": {
+      "id": "102",
+      "content": "一切顺其自然",
+      "target": [
+        "Answer",
+        "Page=102",
+        ""
+      ]
+    },
+    "103": {
+      "id": "103",
+      "content": "一条没有鲜花的道路",
+      "target": [
+        "Answer",
+        "Page=103",
+        ""
+      ]
+    },
+    "104": {
+      "id": "104",
+      "content": "得不到别人的认同",
+      "target": [
+        "Answer",
+        "Page=104",
+        ""
+      ]
+    },
+    "105": {
+      "id": "105",
+      "content": "暂且不要判断",
+      "target": [
+        "Answer",
+        "Page=105",
+        ""
+      ]
+    },
+    "106": {
+      "id": "106",
+      "content": "不要一成不变",
+      "target": [
+        "Answer",
+        "Page=106",
+        ""
+      ]
+    },
+    "107": {
+      "id": "107",
+      "content": "学会认错",
+      "target": [
+        "Answer",
+        "Page=107",
+        ""
+      ]
+    },
+    "108": {
+      "id": "108",
+      "content": "你祈求的一切顺利",
+      "target": [
+        "Answer",
+        "Page=108",
+        ""
+      ]
+    },
+    "109": {
+      "id": "109",
+      "content": "享受全心全意的付出",
+      "target": [
+        "Answer",
+        "Page=109",
+        ""
+      ]
+    },
+    "110": {
+      "id": "110",
+      "content": "站在了最重要的地方",
+      "target": [
+        "Answer",
+        "Page=110",
+        ""
+      ]
+    },
+    "111": {
+      "id": "111",
+      "content": "捕风捉影",
+      "target": [
+        "Answer",
+        "Page=111",
+        ""
+      ]
+    },
+    "112": {
+      "id": "112",
+      "content": "欢天喜地",
+      "target": [
+        "Answer",
+        "Page=112",
+        ""
+      ]
+    },
+    "113": {
+      "id": "113",
+      "content": "轮回",
+      "target": [
+        "Answer",
+        "Page=113",
+        ""
+      ]
+    },
+    "114": {
+      "id": "114",
+      "content": "你无法继续沉睡",
+      "target": [
+        "Answer",
+        "Page=114",
+        ""
+      ]
+    },
+    "115": {
+      "id": "115",
+      "content": "得到了多数的支持",
+      "target": [
+        "Answer",
+        "Page=115",
+        ""
+      ]
+    },
+    "116": {
+      "id": "116",
+      "content": "十分好的预感",
+      "target": [
+        "Answer",
+        "Page=116",
+        ""
+      ]
+    },
+    "117": {
+      "id": "117",
+      "content": "背叛",
+      "target": [
+        "Answer",
+        "Page=117",
+        ""
+      ]
+    },
+    "118": {
+      "id": "118",
+      "content": "盛开",
+      "target": [
+        "Answer",
+        "Page=118",
+        ""
+      ]
+    },
+    "119": {
+      "id": "119",
+      "content": "学会改变什么",
+      "target": [
+        "Answer",
+        "Page=119",
+        ""
+      ]
+    },
+    "120": {
+      "id": "120",
+      "content": "最划算的交换",
+      "target": [
+        "Answer",
+        "Page=120",
+        ""
+      ]
+    },
+    "121": {
+      "id": "121",
+      "content": "退后一厘米",
+      "target": [
+        "Answer",
+        "Page=121",
+        ""
+      ]
+    },
+    "122": {
+      "id": "122",
+      "content": "这真是一个奇怪的问题",
+      "target": [
+        "Answer",
+        "Page=122",
+        ""
+      ]
+    },
+    "123": {
+      "id": "123",
+      "content": "用力活着",
+      "target": [
+        "Answer",
+        "Page=123",
+        ""
+      ]
+    },
+    "124": {
+      "id": "124",
+      "content": "成长",
+      "target": [
+        "Answer",
+        "Page=124",
+        ""
+      ]
+    },
+    "125": {
+      "id": "125",
+      "content": "最好的事情正要发生",
+      "target": [
+        "Answer",
+        "Page=125",
+        ""
+      ]
+    },
+    "126": {
+      "id": "126",
+      "content": "没有什么是对的",
+      "target": [
+        "Answer",
+        "Page=126",
+        ""
+      ]
+    },
+    "127": {
+      "id": "127",
+      "content": "堕落",
+      "target": [
+        "Answer",
+        "Page=127",
+        ""
+      ]
+    },
+    "128": {
+      "id": "128",
+      "content": "多余",
+      "target": [
+        "Answer",
+        "Page=128",
+        ""
+      ]
+    },
+    "129": {
+      "id": "129",
+      "content": "必须努力奔跑起来",
+      "target": [
+        "Answer",
+        "Page=129",
+        ""
+      ]
+    },
+    "130": {
+      "id": "130",
+      "content": "会有人陪着你",
+      "target": [
+        "Answer",
+        "Page=130",
+        ""
+      ]
+    },
+    "131": {
+      "id": "131",
+      "content": "驾驭",
+      "target": [
+        "Answer",
+        "Page=131",
+        ""
+      ]
+    },
+    "132": {
+      "id": "132",
+      "content": "站起来去战斗",
+      "target": [
+        "Answer",
+        "Page=132",
+        ""
+      ]
+    },
+    "133": {
+      "id": "133",
+      "content": "不要看轻别人",
+      "target": [
+        "Answer",
+        "Page=133",
+        ""
+      ]
+    },
+    "134": {
+      "id": "134",
+      "content": "多读一本书",
+      "target": [
+        "Answer",
+        "Page=134",
+        ""
+      ]
+    },
+    "135": {
+      "id": "135",
+      "content": "下一页才是你的人生答案",
+      "target": [
+        "Answer",
+        "Page=135",
+        ""
+      ]
+    },
+    "136": {
+      "id": "136",
+      "content": "出发",
+      "target": [
+        "Answer",
+        "Page=136",
+        ""
+      ]
+    },
+    "137": {
+      "id": "137",
+      "content": "差不多得了",
+      "target": [
+        "Answer",
+        "Page=137",
+        ""
+      ]
+    },
+    "138": {
+      "id": "138",
+      "content": "不要给人添麻烦",
+      "target": [
+        "Answer",
+        "Page=138",
+        ""
+      ]
+    },
+    "139": {
+      "id": "139",
+      "content": "一个人的细水长流",
+      "target": [
+        "Answer",
+        "Page=139",
+        ""
+      ]
+    },
+    "140": {
+      "id": "140",
+      "content": "左边",
+      "target": [
+        "Answer",
+        "Page=140",
+        ""
+      ]
+    },
+    "141": {
+      "id": "141",
+      "content": "有人浪费了你的时间",
+      "target": [
+        "Answer",
+        "Page=141",
+        ""
+      ]
+    },
+    "142": {
+      "id": "142",
+      "content": "最后什么都没改变",
+      "target": [
+        "Answer",
+        "Page=142",
+        ""
+      ]
+    },
+    "143": {
+      "id": "143",
+      "content": "对，去吧！",
+      "target": [
+        "Answer",
+        "Page=143",
+        ""
+      ]
+    },
+    "144": {
+      "id": "144",
+      "content": "扔掉这些东西",
+      "target": [
+        "Answer",
+        "Page=144",
+        ""
+      ]
+    },
+    "145": {
+      "id": "145",
+      "content": "有些人开始慌乱",
+      "target": [
+        "Answer",
+        "Page=145",
+        ""
+      ]
+    },
+    "146": {
+      "id": "146",
+      "content": "找回自己",
+      "target": [
+        "Answer",
+        "Page=146",
+        ""
+      ]
+    },
+    "147": {
+      "id": "147",
+      "content": "重生",
+      "target": [
+        "Answer",
+        "Page=147",
+        ""
+      ]
+    },
+    "148": {
+      "id": "148",
+      "content": "慢些，我们就会更快",
+      "target": [
+        "Answer",
+        "Page=148",
+        ""
+      ]
+    },
+    "149": {
+      "id": "149",
+      "content": "一个人的朝圣",
+      "target": [
+        "Answer",
+        "Page=149",
+        ""
+      ]
+    },
+    "150": {
+      "id": "150",
+      "content": "孤单",
+      "target": [
+        "Answer",
+        "Page=150",
+        ""
+      ]
+    },
+    "151": {
+      "id": "151",
+      "content": "下一个天亮",
+      "target": [
+        "Answer",
+        "Page=151",
+        ""
+      ]
+    },
+    "152": {
+      "id": "152",
+      "content": "独角戏",
+      "target": [
+        "Answer",
+        "Page=152",
+        ""
+      ]
+    },
+    "153": {
+      "id": "153",
+      "content": "平凡之路",
+      "target": [
+        "Answer",
+        "Page=153",
+        ""
+      ]
+    },
+    "154": {
+      "id": "154",
+      "content": "直面残酷",
+      "target": [
+        "Answer",
+        "Page=154",
+        ""
+      ]
+    },
+    "155": {
+      "id": "155",
+      "content": "泡沫",
+      "target": [
+        "Answer",
+        "Page=155",
+        ""
+      ]
+    },
+    "156": {
+      "id": "156",
+      "content": "你大概会受点伤",
+      "target": [
+        "Answer",
+        "Page=156",
+        ""
+      ]
+    },
+    "157": {
+      "id": "157",
+      "content": "远行",
+      "target": [
+        "Answer",
+        "Page=157",
+        ""
+      ]
+    },
+    "158": {
+      "id": "158",
+      "content": "一直在找什么",
+      "target": [
+        "Answer",
+        "Page=158",
+        ""
+      ]
+    },
+    "159": {
+      "id": "159",
+      "content": "回头看看",
+      "target": [
+        "Answer",
+        "Page=159",
+        ""
+      ]
+    },
+    "160": {
+      "id": "160",
+      "content": "唤醒沉睡的你",
+      "target": [
+        "Answer",
+        "Page=160",
+        ""
+      ]
+    },
+    "161": {
+      "id": "161",
+      "content": "也许会有好转",
+      "target": [
+        "Answer",
+        "Page=161",
+        ""
+      ]
+    },
+    "162": {
+      "id": "162",
+      "content": "烦恼快要消失了",
+      "target": [
+        "Answer",
+        "Page=162",
+        ""
+      ]
+    },
+    "163": {
+      "id": "163",
+      "content": "一无所有",
+      "target": [
+        "Answer",
+        "Page=163",
+        ""
+      ]
+    },
+    "164": {
+      "id": "164",
+      "content": "显得有些唐突",
+      "target": [
+        "Answer",
+        "Page=164",
+        ""
+      ]
+    },
+    "165": {
+      "id": "165",
+      "content": "迷人的危险",
+      "target": [
+        "Answer",
+        "Page=165",
+        ""
+      ]
+    },
+    "166": {
+      "id": "166",
+      "content": "结束倒计时",
+      "target": [
+        "Answer",
+        "Page=166",
+        ""
+      ]
+    },
+    "167": {
+      "id": "167",
+      "content": "第二次被伤害的机会",
+      "target": [
+        "Answer",
+        "Page=167",
+        ""
+      ]
+    },
+    "168": {
+      "id": "168",
+      "content": "并不会让你高兴",
+      "target": [
+        "Answer",
+        "Page=168",
+        ""
+      ]
+    },
+    "169": {
+      "id": "169",
+      "content": "没什么放不下",
+      "target": [
+        "Answer",
+        "Page=169",
+        ""
+      ]
+    },
+    "170": {
+      "id": "170",
+      "content": "等待",
+      "target": [
+        "Answer",
+        "Page=170",
+        ""
+      ]
+    },
+    "171": {
+      "id": "171",
+      "content": "永远不会愈合的伤口",
+      "target": [
+        "Answer",
+        "Page=171",
+        ""
+      ]
+    },
+    "172": {
+      "id": "172",
+      "content": "骗不到自己",
+      "target": [
+        "Answer",
+        "Page=172",
+        ""
+      ]
+    },
+    "173": {
+      "id": "173",
+      "content": "悄悄躲开",
+      "target": [
+        "Answer",
+        "Page=173",
+        ""
+      ]
+    },
+    "174": {
+      "id": "174",
+      "content": "一场完美的悲剧",
+      "target": [
+        "Answer",
+        "Page=174",
+        ""
+      ]
+    },
+    "175": {
+      "id": "175",
+      "content": "寻寻觅觅",
+      "target": [
+        "Answer",
+        "Page=175",
+        ""
+      ]
+    },
+    "176": {
+      "id": "176",
+      "content": "不要做出任何决定",
+      "target": [
+        "Answer",
+        "Page=176",
+        ""
+      ]
+    },
+    "177": {
+      "id": "177",
+      "content": "开心的肯定",
+      "target": [
+        "Answer",
+        "Page=177",
+        ""
+      ]
+    },
+    "178": {
+      "id": "178",
+      "content": "浪费光阴",
+      "target": [
+        "Answer",
+        "Page=178",
+        ""
+      ]
+    },
+    "179": {
+      "id": "179",
+      "content": "保密",
+      "target": [
+        "Answer",
+        "Page=179",
+        ""
+      ]
+    },
+    "180": {
+      "id": "180",
+      "content": "被唾弃的决定",
+      "target": [
+        "Answer",
+        "Page=180",
+        ""
+      ]
+    },
+    "181": {
+      "id": "181",
+      "content": "停止向前",
+      "target": [
+        "Answer",
+        "Page=181",
+        ""
+      ]
+    },
+    "182": {
+      "id": "182",
+      "content": "有点儿意思",
+      "target": [
+        "Answer",
+        "Page=182",
+        ""
+      ]
+    },
+    "183": {
+      "id": "183",
+      "content": "谢谢",
+      "target": [
+        "Answer",
+        "Page=183",
+        ""
+      ]
+    },
+    "184": {
+      "id": "184",
+      "content": "再也不要见",
+      "target": [
+        "Answer",
+        "Page=184",
+        ""
+      ]
+    },
+    "185": {
+      "id": "185",
+      "content": "完美时刻",
+      "target": [
+        "Answer",
+        "Page=185",
+        ""
+      ]
+    },
+    "186": {
+      "id": "186",
+      "content": "会让你痛苦的",
+      "target": [
+        "Answer",
+        "Page=186",
+        ""
+      ]
+    },
+    "187": {
+      "id": "187",
+      "content": "僵持不下",
+      "target": [
+        "Answer",
+        "Page=187",
+        ""
+      ]
+    },
+    "188": {
+      "id": "188",
+      "content": "必不可少",
+      "target": [
+        "Answer",
+        "Page=188",
+        ""
+      ]
+    },
+    "189": {
+      "id": "189",
+      "content": "对不起",
+      "target": [
+        "Answer",
+        "Page=189",
+        ""
+      ]
+    },
+    "190": {
+      "id": "190",
+      "content": "试着慷概一点儿",
+      "target": [
+        "Answer",
+        "Page=190",
+        ""
+      ]
+    },
+    "191": {
+      "id": "191",
+      "content": "这不是能犹豫的事儿",
+      "target": [
+        "Answer",
+        "Page=191",
+        ""
+      ]
+    },
+    "192": {
+      "id": "192",
+      "content": "同意",
+      "target": [
+        "Answer",
+        "Page=192",
+        ""
+      ]
+    },
+    "193": {
+      "id": "193",
+      "content": "试着安静一会儿",
+      "target": [
+        "Answer",
+        "Page=193",
+        ""
+      ]
+    },
+    "194": {
+      "id": "194",
+      "content": "默默无闻",
+      "target": [
+        "Answer",
+        "Page=194",
+        ""
+      ]
+    },
+    "195": {
+      "id": "195",
+      "content": "虚空",
+      "target": [
+        "Answer",
+        "Page=195",
+        ""
+      ]
+    },
+    "196": {
+      "id": "196",
+      "content": "戒掉过分的急躁",
+      "target": [
+        "Answer",
+        "Page=196",
+        ""
+      ]
+    },
+    "197": {
+      "id": "197",
+      "content": "不要隐藏起来",
+      "target": [
+        "Answer",
+        "Page=197",
+        ""
+      ]
+    },
+    "198": {
+      "id": "198",
+      "content": "其实大家都知道",
+      "target": [
+        "Answer",
+        "Page=198",
+        ""
+      ]
+    },
+    "199": {
+      "id": "199",
+      "content": "会被一直依赖的",
+      "target": [
+        "Answer",
+        "Page=199",
+        ""
+      ]
+    },
+    "200": {
+      "id": "200",
+      "content": "全部给它",
+      "target": [
+        "Answer",
+        "Page=200",
+        ""
+      ]
+    },
+    "201": {
+      "id": "201",
+      "content": "坚持了不该坚持的",
+      "target": [
+        "Answer",
+        "Page=201",
+        ""
+      ]
+    },
+    "202": {
+      "id": "202",
+      "content": "你好像舍不得",
+      "target": [
+        "Answer",
+        "Page=202",
+        ""
+      ]
+    },
+    "203": {
+      "id": "203",
+      "content": "有点儿心疼",
+      "target": [
+        "Answer",
+        "Page=203",
+        ""
+      ]
+    },
+    "204": {
+      "id": "204",
+      "content": "轻而易举的伤害",
+      "target": [
+        "Answer",
+        "Page=204",
+        ""
+      ]
+    },
+    "205": {
+      "id": "205",
+      "content": "卑微的等待",
+      "target": [
+        "Answer",
+        "Page=205",
+        ""
+      ]
+    },
+    "206": {
+      "id": "206",
+      "content": "你有必要傻一点",
+      "target": [
+        "Answer",
+        "Page=206",
+        ""
+      ]
+    },
+    "207": {
+      "id": "207",
+      "content": "一成不变",
+      "target": [
+        "Answer",
+        "Page=207",
+        ""
+      ]
+    },
+    "208": {
+      "id": "208",
+      "content": "你会忘记它",
+      "target": [
+        "Answer",
+        "Page=208",
+        ""
+      ]
+    },
+    "209": {
+      "id": "209",
+      "content": "禁言",
+      "target": [
+        "Answer",
+        "Page=209",
+        ""
+      ]
+    },
+    "210": {
+      "id": "210",
+      "content": "只是一场梦",
+      "target": [
+        "Answer",
+        "Page=210",
+        ""
+      ]
+    },
+    "211": {
+      "id": "211",
+      "content": "你要勇敢的离开",
+      "target": [
+        "Answer",
+        "Page=211",
+        ""
+      ]
+    },
+    "212": {
+      "id": "212",
+      "content": "拼凑不了的昨天",
+      "target": [
+        "Answer",
+        "Page=212",
+        ""
+      ]
+    },
+    "213": {
+      "id": "213",
+      "content": "容易被操控",
+      "target": [
+        "Answer",
+        "Page=213",
+        ""
+      ]
+    },
+    "214": {
+      "id": "214",
+      "content": "尽你最大的能力",
+      "target": [
+        "Answer",
+        "Page=214",
+        ""
+      ]
+    },
+    "215": {
+      "id": "215",
+      "content": "去忘记",
+      "target": [
+        "Answer",
+        "Page=215",
+        ""
+      ]
+    },
+    "216": {
+      "id": "216",
+      "content": "大家好像都不认同",
+      "target": [
+        "Answer",
+        "Page=216",
+        ""
+      ]
+    },
+    "217": {
+      "id": "217",
+      "content": "认真起来",
+      "target": [
+        "Answer",
+        "Page=217",
+        ""
+      ]
+    },
+    "218": {
+      "id": "218",
+      "content": "值得去做的事",
+      "target": [
+        "Answer",
+        "Page=218",
+        ""
+      ]
+    },
+    "219": {
+      "id": "219",
+      "content": "是",
+      "target": [
+        "Answer",
+        "Page=219",
+        ""
+      ]
+    },
+    "220": {
+      "id": "220",
+      "content": "白日梦",
+      "target": [
+        "Answer",
+        "Page=220",
+        ""
+      ]
+    },
+    "221": {
+      "id": "221",
+      "content": "转个身忘记吧",
+      "target": [
+        "Answer",
+        "Page=221",
+        ""
+      ]
+    },
+    "222": {
+      "id": "222",
+      "content": "你可能会比较悲伤",
+      "target": [
+        "Answer",
+        "Page=222",
+        ""
+      ]
+    },
+    "223": {
+      "id": "223",
+      "content": "这绝对是个好主意",
+      "target": [
+        "Answer",
+        "Page=223",
+        ""
+      ]
+    },
+    "224": {
+      "id": "224",
+      "content": "好的指引",
+      "target": [
+        "Answer",
+        "Page=224",
+        ""
+      ]
+    },
+    "225": {
+      "id": "225",
+      "content": "不是",
+      "target": [
+        "Answer",
+        "Page=225",
+        ""
+      ]
+    },
+    "226": {
+      "id": "226",
+      "content": "充满未知的迷惑",
+      "target": [
+        "Answer",
+        "Page=226",
+        ""
+      ]
+    },
+    "227": {
+      "id": "227",
+      "content": "光明的",
+      "target": [
+        "Answer",
+        "Page=227",
+        ""
+      ]
+    },
+    "228": {
+      "id": "228",
+      "content": "幼稚又可笑",
+      "target": [
+        "Answer",
+        "Page=228",
+        ""
+      ]
+    },
+    "229": {
+      "id": "229",
+      "content": "你很幸运",
+      "target": [
+        "Answer",
+        "Page=229",
+        ""
+      ]
+    },
+    "230": {
+      "id": "230",
+      "content": "机会就在眼前",
+      "target": [
+        "Answer",
+        "Page=230",
+        ""
+      ]
+    },
+    "231": {
+      "id": "231",
+      "content": "不如忘掉这个问题",
+      "target": [
+        "Answer",
+        "Page=231",
+        ""
+      ]
+    },
+    "232": {
+      "id": "232",
+      "content": "又干净又明亮",
+      "target": [
+        "Answer",
+        "Page=232",
+        ""
+      ]
+    },
+    "233": {
+      "id": "233",
+      "content": "专注一点",
+      "target": [
+        "Answer",
+        "Page=233",
+        ""
+      ]
+    },
+    "234": {
+      "id": "234",
+      "content": "殊途同归",
+      "target": [
+        "Answer",
+        "Page=234",
+        ""
+      ]
+    },
+    "235": {
+      "id": "235",
+      "content": "背道而驰",
+      "target": [
+        "Answer",
+        "Page=235",
+        ""
+      ]
+    },
+    "236": {
+      "id": "236",
+      "content": "小迷糊",
+      "target": [
+        "Answer",
+        "Page=236",
+        ""
+      ]
+    },
+    "237": {
+      "id": "237",
+      "content": "你在开玩笑吗",
+      "target": [
+        "Answer",
+        "Page=237",
+        ""
+      ]
+    },
+    "238": {
+      "id": "238",
+      "content": "别难过你是最棒的",
+      "target": [
+        "Answer",
+        "Page=238",
+        ""
+      ]
+    },
+    "239": {
+      "id": "239",
+      "content": "吃点东西冷静一下",
+      "target": [
+        "Answer",
+        "Page=239",
+        ""
+      ]
+    },
+    "240": {
+      "id": "240",
+      "content": "这个大概会让你哭泣",
+      "target": [
+        "Answer",
+        "Page=240",
+        ""
+      ]
+    },
+    "241": {
+      "id": "241",
+      "content": "高兴起来吧你这么厉害",
+      "target": [
+        "Answer",
+        "Page=241",
+        ""
+      ]
+    },
+    "242": {
+      "id": "242",
+      "content": "别总想着过去了",
+      "target": [
+        "Answer",
+        "Page=242",
+        ""
+      ]
+    },
+    "243": {
+      "id": "243",
+      "content": "捍卫它",
+      "target": [
+        "Answer",
+        "Page=243",
+        ""
+      ]
+    },
+    "244": {
+      "id": "244",
+      "content": "无谓的徘徊",
+      "target": [
+        "Answer",
+        "Page=244",
+        ""
+      ]
+    },
+    "245": {
+      "id": "245",
+      "content": "将要被击渍",
+      "target": [
+        "Answer",
+        "Page=245",
+        ""
+      ]
+    },
+    "246": {
+      "id": "246",
+      "content": "不必耿耿于怀",
+      "target": [
+        "Answer",
+        "Page=246",
+        ""
+      ]
+    },
+    "247": {
+      "id": "247",
+      "content": "放在心里吧这样比较好点",
+      "target": [
+        "Answer",
+        "Page=247",
+        ""
+      ]
+    },
+    "248": {
+      "id": "248",
+      "content": "不用伪装到面目全非",
+      "target": [
+        "Answer",
+        "Page=248",
+        ""
+      ]
+    },
+    "249": {
+      "id": "249",
+      "content": "别压抑自己的天性",
+      "target": [
+        "Answer",
+        "Page=249",
+        ""
+      ]
+    },
+    "250": {
+      "id": "250",
+      "content": "一个人安安静静待一会儿",
+      "target": [
+        "Answer",
+        "Page=250",
+        ""
+      ]
+    },
+    "251": {
+      "id": "251",
+      "content": "既然认准这条路，就不要去想走多久",
+      "target": [
+        "Answer",
+        "Page=251",
+        ""
+      ]
+    },
+    "252": {
+      "id": "252",
+      "content": "大哭一场会好受点",
+      "target": [
+        "Answer",
+        "Page=252",
+        ""
+      ]
+    },
+    "253": {
+      "id": "253",
+      "content": "总会慢慢淡去的",
+      "target": [
+        "Answer",
+        "Page=253",
+        ""
+      ]
+    },
+    "254": {
+      "id": "254",
+      "content": "明天就会有新鲜事儿发生",
+      "target": [
+        "Answer",
+        "Page=254",
+        ""
+      ]
+    },
+    "255": {
+      "id": "255",
+      "content": "这事情要靠缘分",
+      "target": [
+        "Answer",
+        "Page=255",
+        ""
+      ]
+    },
+    "256": {
+      "id": "256",
+      "content": "太槽糕了",
+      "target": [
+        "Answer",
+        "Page=256",
+        ""
+      ]
+    },
+    "257": {
+      "id": "257",
+      "content": "这是起跑线",
+      "target": [
+        "Answer",
+        "Page=257",
+        ""
+      ]
+    },
+    "258": {
+      "id": "258",
+      "content": "没事，有我在",
+      "target": [
+        "Answer",
+        "Page=258",
+        ""
+      ]
+    },
+    "259": {
+      "id": "259",
+      "content": "不要把所有表情都写在脸上",
+      "target": [
+        "Answer",
+        "Page=259",
+        ""
+      ]
+    },
+    "260": {
+      "id": "260",
+      "content": "别人会对你苦笑",
+      "target": [
+        "Answer",
+        "Page=260",
+        ""
+      ]
+    },
+    "261": {
+      "id": "261",
+      "content": "好像会很累",
+      "target": [
+        "Answer",
+        "Page=261",
+        ""
+      ]
+    },
+    "262": {
+      "id": "262",
+      "content": "有人撑着你向前",
+      "target": [
+        "Answer",
+        "Page=262",
+        ""
+      ]
+    },
+    "263": {
+      "id": "263",
+      "content": "你需要的只是勇气",
+      "target": [
+        "Answer",
+        "Page=263",
+        ""
+      ]
+    },
+    "264": {
+      "id": "264",
+      "content": "不甘心的话就努力争取吧",
+      "target": [
+        "Answer",
+        "Page=264",
+        ""
+      ]
+    },
+    "265": {
+      "id": "265",
+      "content": "无条件的付出",
+      "target": [
+        "Answer",
+        "Page=265",
+        ""
+      ]
+    },
+    "266": {
+      "id": "266",
+      "content": "试着更快一些",
+      "target": [
+        "Answer",
+        "Page=266",
+        ""
+      ]
+    },
+    "267": {
+      "id": "267",
+      "content": "这是昂贵的礼物",
+      "target": [
+        "Answer",
+        "Page=267",
+        ""
+      ]
+    },
+    "268": {
+      "id": "268",
+      "content": "不能永远一成不变",
+      "target": [
+        "Answer",
+        "Page=268",
+        ""
+      ]
+    },
+    "269": {
+      "id": "269",
+      "content": "甜蜜",
+      "target": [
+        "Answer",
+        "Page=269",
+        ""
+      ]
+    },
+    "270": {
+      "id": "270",
+      "content": "会有一些困难",
+      "target": [
+        "Answer",
+        "Page=270",
+        ""
+      ]
+    },
+    "271": {
+      "id": "271",
+      "content": "等待下一个故事的发生",
+      "target": [
+        "Answer",
+        "Page=271",
+        ""
+      ]
+    },
+    "272": {
+      "id": "272",
+      "content": "试着面对自己真实的想法",
+      "target": [
+        "Answer",
+        "Page=272",
+        ""
+      ]
+    },
+    "273": {
+      "id": "273",
+      "content": "这就是结局",
+      "target": [
+        "Answer",
+        "Page=273",
+        ""
+      ]
+    },
+    "274": {
+      "id": "274",
+      "content": "心会冷掉",
+      "target": [
+        "Answer",
+        "Page=274",
+        ""
+      ]
+    },
+    "275": {
+      "id": "275",
+      "content": "愿意并且相信",
+      "target": [
+        "Answer",
+        "Page=275",
+        ""
+      ]
+    },
+    "276": {
+      "id": "276",
+      "content": "守护",
+      "target": [
+        "Answer",
+        "Page=276",
+        ""
+      ]
+    },
+    "277": {
+      "id": "277",
+      "content": "将要奔赴一场未知的路程",
+      "target": [
+        "Answer",
+        "Page=277",
+        ""
+      ]
+    },
+    "278": {
+      "id": "278",
+      "content": "隐忍",
+      "target": [
+        "Answer",
+        "Page=278",
+        ""
+      ]
+    },
+    "279": {
+      "id": "279",
+      "content": "不必要的退让",
+      "target": [
+        "Answer",
+        "Page=279",
+        ""
+      ]
+    },
+    "280": {
+      "id": "280",
+      "content": "这大概会让你有点寂寞",
+      "target": [
+        "Answer",
+        "Page=280",
+        ""
+      ]
+    },
+    "281": {
+      "id": "281",
+      "content": "形同陌路",
+      "target": [
+        "Answer",
+        "Page=281",
+        ""
+      ]
+    },
+    "282": {
+      "id": "282",
+      "content": "不要轻易去相信",
+      "target": [
+        "Answer",
+        "Page=282",
+        ""
+      ]
+    },
+    "283": {
+      "id": "283",
+      "content": "可能会很累",
+      "target": [
+        "Answer",
+        "Page=283",
+        ""
+      ]
+    },
+    "284": {
+      "id": "284",
+      "content": "有些人选择了离开",
+      "target": [
+        "Answer",
+        "Page=284",
+        ""
+      ]
+    },
+    "285": {
+      "id": "285",
+      "content": "会让周围的人感觉到温暖",
+      "target": [
+        "Answer",
+        "Page=285",
+        ""
+      ]
+    },
+    "286": {
+      "id": "286",
+      "content": "会有一个风光明媚的未来",
+      "target": [
+        "Answer",
+        "Page=286",
+        ""
+      ]
+    },
+    "287": {
+      "id": "287",
+      "content": "大概要多想一会儿",
+      "target": [
+        "Answer",
+        "Page=287",
+        ""
+      ]
+    },
+    "288": {
+      "id": "288",
+      "content": "值得肯定",
+      "target": [
+        "Answer",
+        "Page=288",
+        ""
+      ]
+    },
+    "289": {
+      "id": "289",
+      "content": "好像会有很大的麻烦",
+      "target": [
+        "Answer",
+        "Page=289",
+        ""
+      ]
+    },
+    "290": {
+      "id": "290",
+      "content": "注意一下周围",
+      "target": [
+        "Answer",
+        "Page=290",
+        ""
+      ]
+    },
+    "291": {
+      "id": "291",
+      "content": "你将会有好的运气",
+      "target": [
+        "Answer",
+        "Page=291",
+        ""
+      ]
+    },
+    "292": {
+      "id": "292",
+      "content": "大概吧",
+      "target": [
+        "Answer",
+        "Page=292",
+        ""
+      ]
+    },
+    "293": {
+      "id": "293",
+      "content": "漂亮",
+      "target": [
+        "Answer",
+        "Page=293",
+        ""
+      ]
+    },
+    "294": {
+      "id": "294",
+      "content": "你可能会失去一些东西",
+      "target": [
+        "Answer",
+        "Page=294",
+        ""
+      ]
+    },
+    "295": {
+      "id": "295",
+      "content": "看见的都不是真的",
+      "target": [
+        "Answer",
+        "Page=295",
+        ""
+      ]
+    },
+    "296": {
+      "id": "296",
+      "content": "苦涩",
+      "target": [
+        "Answer",
+        "Page=296",
+        ""
+      ]
+    },
+    "297": {
+      "id": "297",
+      "content": "看向未来",
+      "target": [
+        "Answer",
+        "Page=297",
+        ""
+      ]
+    },
+    "298": {
+      "id": "298",
+      "content": "笑",
+      "target": [
+        "Answer",
+        "Page=298",
+        ""
+      ]
+    },
+    "299": {
+      "id": "299",
+      "content": "接受的终将会接受",
+      "target": [
+        "Answer",
+        "Page=299",
+        ""
+      ]
+    },
+    "300": {
+      "id": "300",
+      "content": "保护你的温暖所在",
+      "target": [
+        "Answer",
+        "Page=300",
+        ""
+      ]
+    },
+    "301": {
+      "id": "301",
+      "content": "这就是命",
+      "target": [
+        "Answer",
+        "Page=301",
+        ""
+      ]
+    },
+    "302": {
+      "id": "302",
+      "content": "未来会变得特别繁忙",
+      "target": [
+        "Answer",
+        "Page=302",
+        ""
+      ]
+    },
+    "303": {
+      "id": "303",
+      "content": "居心叵测",
+      "target": [
+        "Answer",
+        "Page=303",
+        ""
+      ]
+    },
+    "304": {
+      "id": "304",
+      "content": "这简直太有趣了",
+      "target": [
+        "Answer",
+        "Page=304",
+        ""
+      ]
+    },
+    "305": {
+      "id": "305",
+      "content": "胜券在握",
+      "target": [
+        "Answer",
+        "Page=305",
+        ""
+      ]
+    },
+    "306": {
+      "id": "306",
+      "content": "突如其来的幸福",
+      "target": [
+        "Answer",
+        "Page=306",
+        ""
+      ]
+    },
+    "307": {
+      "id": "307",
+      "content": "平分秋色",
+      "target": [
+        "Answer",
+        "Page=307",
+        ""
+      ]
+    },
+    "308": {
+      "id": "308",
+      "content": "非常融洽",
+      "target": [
+        "Answer",
+        "Page=308",
+        ""
+      ]
+    },
+    "309": {
+      "id": "309",
+      "content": "按照一定的规律到达了终点",
+      "target": [
+        "Answer",
+        "Page=309",
+        ""
+      ]
+    },
+    "310": {
+      "id": "310",
+      "content": "平衡",
+      "target": [
+        "Answer",
+        "Page=310",
+        ""
+      ]
+    },
+    "311": {
+      "id": "311",
+      "content": "残留的遗撼",
+      "target": [
+        "Answer",
+        "Page=311",
+        ""
+      ]
+    },
+    "312": {
+      "id": "312",
+      "content": "拜拜",
+      "target": [
+        "Answer",
+        "Page=312",
+        ""
+      ]
+    },
+    "313": {
+      "id": "313",
+      "content": "特别的见解",
+      "target": [
+        "Answer",
+        "Page=313",
+        ""
+      ]
+    },
+    "314": {
+      "id": "314",
+      "content": "最特别的幸运",
+      "target": [
+        "Answer",
+        "Page=314",
+        ""
+      ]
+    },
+    "315": {
+      "id": "315",
+      "content": "值得喝一杯",
+      "target": [
+        "Answer",
+        "Page=315",
+        ""
+      ]
+    },
+    "316": {
+      "id": "316",
+      "content": "并不确定真伪",
+      "target": [
+        "Answer",
+        "Page=316",
+        ""
+      ]
+    },
+    "317": {
+      "id": "317",
+      "content": "使人警惕起来",
+      "target": [
+        "Answer",
+        "Page=317",
+        ""
+      ]
+    },
+    "318": {
+      "id": "318",
+      "content": "空想",
+      "target": [
+        "Answer",
+        "Page=318",
+        ""
+      ]
+    },
+    "319": {
+      "id": "319",
+      "content": "精彩的发展",
+      "target": [
+        "Answer",
+        "Page=319",
+        ""
+      ]
+    },
+    "320": {
+      "id": "320",
+      "content": "你会好起来",
+      "target": [
+        "Answer",
+        "Page=320",
+        ""
+      ]
+    },
+    "321": {
+      "id": "321",
+      "content": "勇敢地出发吧！",
+      "target": [
+        "Answer",
+        "Page=321",
+        ""
+      ]
+    },
+    "322": {
+      "id": "322",
+      "content": "小心地处理",
+      "target": [
+        "Answer",
+        "Page=322",
+        ""
+      ]
+    },
+    "323": {
+      "id": "323",
+      "content": "听取意见",
+      "target": [
+        "Answer",
+        "Page=323",
+        ""
+      ]
+    },
+    "324": {
+      "id": "324",
+      "content": "胜利女神在你这边",
+      "target": [
+        "Answer",
+        "Page=324",
+        ""
+      ]
+    },
+    "325": {
+      "id": "325",
+      "content": "关系会有好转",
+      "target": [
+        "Answer",
+        "Page=325",
+        ""
+      ]
+    },
+    "326": {
+      "id": "326",
+      "content": "你们会相遇！",
+      "target": [
+        "Answer",
+        "Page=326",
+        ""
+      ]
+    },
+    "327": {
+      "id": "327",
+      "content": "不要害怕",
+      "target": [
+        "Answer",
+        "Page=327",
+        ""
+      ]
+    },
+    "328": {
+      "id": "328",
+      "content": "你的想法很聪明",
+      "target": [
+        "Answer",
+        "Page=328",
+        ""
+      ]
+    },
+    "329": {
+      "id": "329",
+      "content": "好事降临",
+      "target": [
+        "Answer",
+        "Page=329",
+        ""
+      ]
+    },
+    "330": {
+      "id": "330",
+      "content": "不好的事要消失了",
+      "target": [
+        "Answer",
+        "Page=330",
+        ""
+      ]
+    },
+    "331": {
+      "id": "331",
+      "content": "告诉自己是最棒的！",
+      "target": [
+        "Answer",
+        "Page=331",
+        ""
+      ]
+    },
+    "332": {
+      "id": "332",
+      "content": "沉默是金",
+      "target": [
+        "Answer",
+        "Page=332",
+        ""
+      ]
+    },
+    "333": {
+      "id": "333",
+      "content": "你一点也不平凡",
+      "target": [
+        "Answer",
+        "Page=333",
+        ""
+      ]
+    },
+    "334": {
+      "id": "334",
+      "content": "将为他付出努力",
+      "target": [
+        "Answer",
+        "Page=334",
+        ""
+      ]
+    },
+    "335": {
+      "id": "335",
+      "content": "不用理会",
+      "target": [
+        "Answer",
+        "Page=335",
+        ""
+      ]
+    },
+    "336": {
+      "id": "336",
+      "content": "有一点突然",
+      "target": [
+        "Answer",
+        "Page=336",
+        ""
+      ]
+    },
+    "337": {
+      "id": "337",
+      "content": "这是幸运的",
+      "target": [
+        "Answer",
+        "Page=337",
+        ""
+      ]
+    },
+    "338": {
+      "id": "338",
+      "content": "尊重自己的内心",
+      "target": [
+        "Answer",
+        "Page=338",
+        ""
+      ]
+    },
+    "339": {
+      "id": "339",
+      "content": "对自己好一点",
+      "target": [
+        "Answer",
+        "Page=339",
+        ""
+      ]
+    },
+    "340": {
+      "id": "340",
+      "content": "把握机会",
+      "target": [
+        "Answer",
+        "Page=340",
+        ""
+      ]
+    },
+    "341": {
+      "id": "341",
+      "content": "不会让你失望",
+      "target": [
+        "Answer",
+        "Page=341",
+        ""
+      ]
+    },
+    "342": {
+      "id": "342",
+      "content": "你会豁然开朗！",
+      "target": [
+        "Answer",
+        "Page=342",
+        ""
+      ]
+    },
+    "343": {
+      "id": "343",
+      "content": "没什么大不了的",
+      "target": [
+        "Answer",
+        "Page=343",
+        ""
+      ]
+    },
+    "344": {
+      "id": "344",
+      "content": "不要勉强自己",
+      "target": [
+        "Answer",
+        "Page=344",
+        ""
+      ]
+    },
+    "345": {
+      "id": "345",
+      "content": "你是最可爱的",
+      "target": [
+        "Answer",
+        "Page=345",
+        ""
+      ]
+    },
+    "346": {
+      "id": "346",
+      "content": "你骗不了自己",
+      "target": [
+        "Answer",
+        "Page=346",
+        ""
+      ]
+    },
+    "347": {
+      "id": "347",
+      "content": "这是一个幸运的开端",
+      "target": [
+        "Answer",
+        "Page=347",
+        ""
+      ]
+    },
+    "348": {
+      "id": "348",
+      "content": "这会有额外的收获",
+      "target": [
+        "Answer",
+        "Page=348",
+        ""
+      ]
+    },
+    "349": {
+      "id": "349",
+      "content": "拒绝内耗",
+      "target": [
+        "Answer",
+        "Page=349",
+        ""
+      ]
+    },
+    "350": {
+      "id": "350",
+      "content": "保持微笑",
+      "target": [
+        "Answer",
+        "Page=350",
+        ""
+      ]
+    },
+    "351": {
+      "id": "351",
+      "content": "向过去道别",
+      "target": [
+        "Answer",
+        "Page=351",
+        ""
+      ]
+    },
+    "352": {
+      "id": "352",
+      "content": "这是一个美好的意外",
+      "target": [
+        "Answer",
+        "Page=352",
+        ""
+      ]
+    },
+    "353": {
+      "id": "353",
+      "content": "你会找到新的契机",
+      "target": [
+        "Answer",
+        "Page=353",
+        ""
+      ]
+    },
+    "354": {
+      "id": "354",
+      "content": "勇敢去爱",
+      "target": [
+        "Answer",
+        "Page=354",
+        ""
+      ]
+    },
+    "355": {
+      "id": "355",
+      "content": "去郊游一下",
+      "target": [
+        "Answer",
+        "Page=355",
+        ""
+      ]
+    },
+    "356": {
+      "id": "356",
+      "content": "你的状态很好",
+      "target": [
+        "Answer",
+        "Page=356",
+        ""
+      ]
+    },
+    "357": {
+      "id": "357",
+      "content": "这是一个大麻烦",
+      "target": [
+        "Answer",
+        "Page=357",
+        ""
+      ]
+    },
+    "358": {
+      "id": "358",
+      "content": "开心的结果",
+      "target": [
+        "Answer",
+        "Page=358",
+        ""
+      ]
+    },
+    "359": {
+      "id": "359",
+      "content": "这会让你幸福",
+      "target": [
+        "Answer",
+        "Page=359",
+        ""
+      ]
+    },
+    "360": {
+      "id": "360",
+      "content": "会越来越好",
+      "target": [
+        "Answer",
+        "Page=360",
+        ""
+      ]
+    },
+    "361": {
+      "id": "361",
+      "content": "你需要新的突破",
+      "target": [
+        "Answer",
+        "Page=361",
+        ""
+      ]
+    },
+    "362": {
+      "id": "362",
+      "content": "触底反弹",
+      "target": [
+        "Answer",
+        "Page=362",
+        ""
+      ]
+    },
+    "363": {
+      "id": "363",
+      "content": "欣赏自己",
+      "target": [
+        "Answer",
+        "Page=363",
+        ""
+      ]
+    },
+    "364": {
+      "id": "364",
+      "content": "你会发现快乐所在",
+      "target": [
+        "Answer",
+        "Page=364",
+        ""
+      ]
+    },
+    "365": {
+      "id": "365",
+      "content": "相遇的契机",
+      "target": [
+        "Answer",
+        "Page=365",
+        ""
+      ]
+    },
+    "366": {
+      "id": "366",
+      "content": "珍惜现在",
+      "target": [
+        "Answer",
+        "Page=366",
+        ""
+      ]
+    },
+    "367": {
+      "id": "367",
+      "content": "学会平静",
+      "target": [
+        "Answer",
+        "Page=367",
+        ""
+      ]
+    },
+    "368": {
+      "id": "368",
+      "content": "天长地久",
+      "target": [
+        "Answer",
+        "Page=368",
+        ""
+      ]
+    },
+    "369": {
+      "id": "369",
+      "content": "告别一段感情",
+      "target": [
+        "Answer",
+        "Page=369",
+        ""
+      ]
+    },
+    "370": {
+      "id": "370",
+      "content": "一直坚持下去",
+      "target": [
+        "Answer",
+        "Page=370",
+        ""
+      ]
+    },
+    "371": {
+      "id": "371",
+      "content": "不要为别人改变",
+      "target": [
+        "Answer",
+        "Page=371",
+        ""
+      ]
+    },
+    "372": {
+      "id": "372",
+      "content": "会看见曙光",
+      "target": [
+        "Answer",
+        "Page=372",
+        ""
+      ]
+    },
+    "373": {
+      "id": "373",
+      "content": "奇迹发生",
+      "target": [
+        "Answer",
+        "Page=373",
+        ""
+      ]
+    },
+    "374": {
+      "id": "374",
+      "content": "肯定自己的选择",
+      "target": [
+        "Answer",
+        "Page=374",
+        ""
+      ]
+    },
+    "375": {
+      "id": "375",
+      "content": "开心第一天",
+      "target": [
+        "Answer",
+        "Page=375",
+        ""
+      ]
+    },
+    "376": {
+      "id": "376",
+      "content": "坚持下去你的事",
+      "target": [
+        "Answer",
+        "Page=376",
+        ""
+      ]
+    },
+    "377": {
+      "id": "377",
+      "content": "甜蜜的未来",
+      "target": [
+        "Answer",
+        "Page=377",
+        ""
+      ]
+    },
+    "378": {
+      "id": "378",
+      "content": "这是你的本能",
+      "target": [
+        "Answer",
+        "Page=378",
+        ""
+      ]
+    },
+    "379": {
+      "id": "379",
+      "content": "光明的未来",
+      "target": [
+        "Answer",
+        "Page=379",
+        ""
+      ]
+    },
+    "380": {
+      "id": "380",
+      "content": "将会实现你的梦想",
+      "target": [
+        "Answer",
+        "Page=380",
+        ""
+      ]
+    },
+    "381": {
+      "id": "381",
+      "content": "美丽的重逢",
+      "target": [
+        "Answer",
+        "Page=381",
+        ""
+      ]
+    },
+    "382": {
+      "id": "382",
+      "content": "直面这件事",
+      "target": [
+        "Answer",
+        "Page=382",
+        ""
+      ]
+    },
+    "383": {
+      "id": "383",
+      "content": "都会成为你的勋章",
+      "target": [
+        "Answer",
+        "Page=383",
+        ""
+      ]
+    },
+    "384": {
+      "id": "384",
+      "content": "接受不好的结果",
+      "target": [
+        "Answer",
+        "Page=384",
+        ""
+      ]
+    },
+    "385": {
+      "id": "385",
+      "content": "自信起来",
+      "target": [
+        "Answer",
+        "Page=385",
+        ""
+      ]
+    },
+    "386": {
+      "id": "386",
+      "content": "坚强",
+      "target": [
+        "Answer",
+        "Page=386",
+        ""
+      ]
+    },
+    "387": {
+      "id": "387",
+      "content": "不要对过去的事耿耿于怀",
+      "target": [
+        "Answer",
+        "Page=387",
+        ""
+      ]
+    },
+    "388": {
+      "id": "388",
+      "content": "享受你自己的成果",
+      "target": [
+        "Answer",
+        "Page=388",
+        ""
+      ]
+    },
+    "389": {
+      "id": "389",
+      "content": "还差一点",
+      "target": [
+        "Answer",
+        "Page=389",
+        ""
+      ]
+    },
+    "390": {
+      "id": "390",
+      "content": "放轻松",
+      "target": [
+        "Answer",
+        "Page=390",
+        ""
+      ]
+    },
+    "391": {
+      "id": "391",
+      "content": "是个好主意",
+      "target": [
+        "Answer",
+        "Page=391",
+        ""
+      ]
+    },
+    "392": {
+      "id": "392",
+      "content": "这好的指引",
+      "target": [
+        "Answer",
+        "Page=392",
+        ""
+      ]
+    },
+    "393": {
+      "id": "393",
+      "content": "早点开始吧",
+      "target": [
+        "Answer",
+        "Page=393",
+        ""
+      ]
+    },
+    "394": {
+      "id": "394",
+      "content": "不要后悔你的决定",
+      "target": [
+        "Answer",
+        "Page=394",
+        ""
+      ]
+    },
+    "395": {
+      "id": "395",
+      "content": "很愉快的相处",
+      "target": [
+        "Answer",
+        "Page=395",
+        ""
+      ]
+    },
+    "396": {
+      "id": "396",
+      "content": "这是终点",
+      "target": [
+        "Answer",
+        "Page=396",
+        ""
+      ]
+    },
+    "397": {
+      "id": "397",
+      "content": "去大胆尝试",
+      "target": [
+        "Answer",
+        "Page=397",
+        ""
+      ]
+    },
+    "398": {
+      "id": "398",
+      "content": "必须保持积极的想法",
+      "target": [
+        "Answer",
+        "Page=398",
+        ""
+      ]
+    },
+    "399": {
+      "id": "399",
+      "content": "换一个方式",
+      "target": [
+        "Answer",
+        "Page=399",
+        ""
+      ]
+    },
+    "400": {
+      "id": "400",
+      "content": "你会事半功倍",
+      "target": [
+        "Answer",
+        "Page=400",
+        ""
+      ]
+    },
+    "401": {
+      "id": "401",
+      "content": "保护自己",
+      "target": [
+        "Answer",
+        "Page=401",
+        ""
+      ]
+    },
+    "402": {
+      "id": "402",
+      "content": "你很优秀",
+      "target": [
+        "Answer",
+        "Page=402",
+        ""
+      ]
+    },
+    "403": {
+      "id": "403",
+      "content": "摆正心态",
+      "target": [
+        "Answer",
+        "Page=403",
+        ""
+      ]
+    },
+    "8266": {
+      "id": "Err.404",
+      "content": "An error occurred when generating answers. Please try again.",
+      "target": [
+        "SystemError=404",
+        "ErrorWhenGeneratingAnswers",
+        "Hidden"
+      ]
+    }
+  },
+  "Version": "1.0.1",
+  "Id": 0,
+  "MaxId": 403,
+  "About": "tboa-The Book of Answers\nAuthor: skyc8266\nConfig Source: hyt804bz, https://answerbook.org/zh-CN/all-answers\nImage Generate: Wan2.5\nCurrent Version: Main App = 1.0.0; Config = 1.0.1; Updater = 1.0.0\n--彩蛋\n原神：芙宁娜扮演水神500年\n崩铁：33550336次轮回\n崩坏3:13人死43次"
+}

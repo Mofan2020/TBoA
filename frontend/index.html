@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Book of Answer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- 顶部菜单栏 -->
+    <div class="menu-bar">
+      <button id="historyBtn" class="menu-btn">历史</button>
+      <button id="infoBtn" class="menu-btn">信息</button>
+    </div>
+
+    <!-- 图片区域 -->
+    <div class="image-container">
+      <div class="image-placeholder">
+        <img id="answerImage" src="placeholder.png" alt="The Book of Answer">
+      </div>
+    </div>
+
+    <!-- 输入区域 -->
+    <h2 class="prompt">请告诉我你的问题</h2>
+    <input type="text" id="questionInput" placeholder="请输入你的问题..." maxlength="100" />
+
+    <!-- 按钮 -->
+    <button id="startBtn" class="action-btn">开始测定</button>
+
+    <!-- 结果区域（可选，但这里用 alert 弹窗） -->
+  </div>
+
+  <!-- 历史记录弹窗 -->
+  <div id="historyModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>历史记录</h2>
+        <span class="close">&times;</span>
+      </div>
+      <div class="modal-body">
+        <div id="historyContent" class="history-content">
+          <!-- 历史记录将在这里显示 -->
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

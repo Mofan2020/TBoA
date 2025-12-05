@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --add-data "frontend:frontend" --add-data "updater:updater" --add-data "config.json:." --name "tboa" main.py
